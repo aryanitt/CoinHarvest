@@ -92,7 +92,7 @@ export function Analytics() {
                 <RechartsTooltip 
                   contentStyle={{ backgroundColor: 'hsl(var(--card))', borderRadius: '12px', border: '1px solid hsl(var(--border))' }}
                   itemStyle={{ color: '#3b82f6', fontWeight: 600 }}
-                  formatter={(value: number) => [`$${value.toLocaleString()}`, "Value"]}
+                  formatter={(value: any) => [`$${value.toLocaleString()}`, "Value"]}
                 />
                 <Area type="monotone" dataKey="value" stroke="#3b82f6" strokeWidth={3} fillOpacity={1} fill="url(#colorValue)" />
               </AreaChart>
@@ -121,7 +121,7 @@ export function Analytics() {
                   contentStyle={{ backgroundColor: 'hsl(var(--card))', borderRadius: '12px', border: '1px solid hsl(var(--border))' }}
                   itemStyle={{ color: '#10b981', fontWeight: 600 }}
                   cursor={{fill: 'rgba(255,255,255,0.05)'}}
-                  formatter={(value: number) => [`$${value.toLocaleString()}`, "Savings"]}
+                  formatter={(value: any) => [`$${value.toLocaleString()}`, "Savings"]}
                 />
                 <Bar dataKey="savings" fill="url(#colorSavings)" radius={[4, 4, 0, 0]} />
               </BarChart>

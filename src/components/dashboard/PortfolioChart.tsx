@@ -25,7 +25,7 @@ export function PortfolioChart() {
             <Tooltip
               contentStyle={{ backgroundColor: 'hsl(var(--card))', borderRadius: '8px', border: '1px solid hsl(var(--border))' }}
               itemStyle={{ color: 'hsl(var(--foreground))' }}
-              formatter={(value: number) => [`$${value.toLocaleString()}`, 'Value']}
+              formatter={(value: any) => [`$${value.toLocaleString()}`, 'Value']}
             />
             <Area type="monotone" dataKey="value" stroke="#3b82f6" strokeWidth={3} fillOpacity={1} fill="url(#colorValue)" />
           </AreaChart>
