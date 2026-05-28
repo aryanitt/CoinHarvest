@@ -1,73 +1,56 @@
-# React + TypeScript + Vite
+# CoinHarvest 🚀
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![CoinHarvest Dashboard](https://images.unsplash.com/photo-1621504450181-5d156f8b4605?auto=format&fit=crop&q=80&w=1200)
 
-Currently, two official plugins are available:
+**CoinHarvest** is a premium, modern fintech dashboard designed to help cryptocurrency investors optimize their portfolios through intelligent Tax Loss Harvesting. Built with performance, aesthetics, and user experience in mind, this application provides institutional-grade analytics in a consumer-friendly interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 📊 **Dynamic Portfolio Analytics**: Real-time tracking of portfolio health, asset allocation, and market sentiment (Fear & Greed index).
+- 📉 **Intelligent Tax Loss Harvesting**: Mathematical engine that calculates optimal harvesting opportunities, allowing users to offset capital gains by realizing strategic losses.
+- 🧮 **Proportional Selling Math**: Advanced input handling that dynamically recalculates Short-Term (STCG) and Long-Term (LTCG) capital gains/losses based on exact partial sell amounts.
+- ⚡ **Blazing Fast Data Grid**: A highly optimized holdings table featuring real-time search, sorting, filtering (Gainers/Losers), and pagination.
+- 🎨 **Stunning UI/UX**: Premium dark mode aesthetics built with Tailwind CSS, featuring frosted glassmorphism, glowing gradients, and smooth Framer Motion micro-interactions.
+- 🚀 **Client-Side Caching**: Lightning-fast page transitions using a custom in-memory caching layer to eliminate redundant API calls.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Tech Stack
 
-## Expanding the ESLint configuration
+- **Framework**: [React 18](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Components**: [Shadcn UI](https://ui.shadcn.com/) + Radix Primitives
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Charts**: [Recharts](https://recharts.org/)
+- **Routing**: [React Router](https://reactrouter.com/)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Quick Start
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+To run this project locally:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+```bash
+# 1. Clone the repository
+git clone https://github.com/aryanitt/CoinHarvest.git
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# 2. Navigate to the directory
+cd CoinHarvest
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the development server
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+The application will be available at `http://localhost:5173`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 📈 Roadmap
+- [x] Global Smart Alerts
+- [x] Client-side routing and layout
+- [x] Tax harvesting proportional math
+- [x] Interactive data tables
+- [ ] Wallet Connection (MetaMask, Phantom)
+- [ ] Real-time price feeds via WebSockets
+- [ ] Export tax reports to CSV/PDF
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+*Crafted with precision for the modern crypto investor.*
